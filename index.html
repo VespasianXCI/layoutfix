@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>ImkerLog</title>
+    <!-- Tailwind CSS laden für das Layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              amber: {
+                50: '#fffbeb',
+                100: '#fef3c7',
+                200: '#fde68a',
+                300: '#fcd34d',
+                400: '#fbbf24',
+                500: '#f59e0b',
+                600: '#d97706',
+                700: '#b45309',
+                800: '#92400e',
+                900: '#78350f',
+              },
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Optimierungen für die mobile Nutzung */
+      body {
+        overscroll-behavior-y: contain;
+        -webkit-tap-highlight-color: transparent;
+      }
+      input, select, textarea {
+        font-size: 16px !important; /* Verhindert das automatische Heranzoomen bei iOS */
+      }
+      .dark {
+        background-color: #0f172a;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Wichtig: Diese Datei verweist auf deine Haupt-Logik -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
